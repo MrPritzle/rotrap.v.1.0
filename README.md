@@ -2,7 +2,8 @@
 A vibecoded app similar to bloxstrap, voidstrap or fishstrap.
 
 ## Instructions:
-1. Download the RoTrap.exe file
-2. Start RoTrap.exe
-3. Allow it on your computer
-4. Use as u like..
+1. Click the "RoTrap" file in "Releases" on the right
+2. Download RoTrap.exe
+3. Start RoTrap.exe
+4. Allow it on your computer
+5. Use as u like..
